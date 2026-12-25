@@ -25,7 +25,7 @@ Unlike the primary WarBronco platform, this device prioritizes portability, simp
 
 ## Initial testing
 
-I ran the device overnight without apparent issues. It didn't catch fire, which was good enough for this particular iteration. However, an overnight run does not establish electrical or thermal safety. Runtime, capture performance and thermal behavior have not been quantified.
+I ran the device overnight without apparent issues. It didn't catch fire, which was good enough for this particular iteration. However, an overnight run does not establish electrical or thermal safety. Subsequent testing yielded approximately 24 hours of runtime on a 10,000 mAh battery pack. Capture performance and thermal behavior have not been quantified.
 
 ## Future improvements
 
