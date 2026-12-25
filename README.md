@@ -17,11 +17,7 @@ As an offshoot of [WarBronco](https://github.com/INIT6Source/WarBronco), I wante
 
 ## Enclosure design
 
-The two stacked containers separate the wireless hardware from the power supply. The upper compartment houses the Mini Wardriver and two antennas secured to the underside of the lid with double-sided tape. A drilled opening between the compartments routes the USB-C cable. The plastic enclosure avoids the shielding associated with metal enclosures.
-
-The lower compartment houses a portable battery pack removed from its original casing. USB-C is accessible for powering the wardriver or charging the battery, and the transparent container keeps the battery's LED indicators visible.
-
-Removing the original battery enclosure introduces electrical, mechanical and thermal risks. This is an experimental prototype, not a validated vehicle installation. Use an intact, protected battery pack for subsequent testing; avoid unattended operation of exposed battery electronics and secure the enclosure away from airbags and direct heat.
+The two stacked containers separate the wireless hardware from the power supply. The upper compartment houses the Mini Wardriver and two antennas secured to the underside of the lid with double-sided tape. A drilled opening between the compartments routes the USB-C cable. The plastic enclosure avoids the shielding associated with metal enclosures. The lower compartment houses a portable battery pack removed from its original casing. USB-C is accessible for powering the wardriver or charging the battery, and the transparent container keeps the battery's LED indicators visible. Removing the original battery enclosure introduces electrical, mechanical and thermal risks. This is an experimental prototype, not a validated vehicle installation. Use an intact, protected battery pack for subsequent testing; avoid unattended operation of exposed battery electronics and secure the enclosure away from airbags and direct heat.
 
 ## Design objectives
 
