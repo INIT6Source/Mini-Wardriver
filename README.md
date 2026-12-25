@@ -1,10 +1,8 @@
 # Mini-Wardriver
 
-A compact, portable, low-power ESP32-based wardriving platform.
+As an offshoot of [WarBronco](https://github.com/INIT6Source/WarBronco), I wanted a compact, self-contained wardriving device that could operate independently of the larger Raspberry Pi platform. The goal was an inexpensive, portable, low-power device for extended sessions.
 
 ![Mini Wardriver prototype on the Ford Bronco dashboard](./HaRYVWXXkAAZBJZ.jpg)
-
-As an offshoot of [WarBronco](https://github.com/INIT6Source/WarBronco), I wanted a compact, self-contained wardriving device that could operate independently of the larger Raspberry Pi platform. The goal was an inexpensive, portable, low-power device for extended sessions.
 
 ## Hardware
 
